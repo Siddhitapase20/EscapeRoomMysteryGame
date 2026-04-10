@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="room_themes">
+        <item>Horror</item>
+        <item>Mystery</item>
+        <item>Sci-Fi</item>
+    </string-array>
+    <color name="cardBg">#00000033</color>
+    <color name="colorAccent">#3b82f6</color>
+    <color name="colorPrimary">#0f172a</color>
+    <color name="colorPrimaryDark">#1e3a5f</color>
+    <color name="danger">#ef4444</color>
+    <color name="gold">#fbbf24</color>
+    <color name="horror_accent">#ef4444</color>
+    <color name="horror_bar">#7f1d1d</color>
+    <color name="horror_bg">#2d0a0a</color>
+    <color name="leaderboard_bg">#E3F2FD</color>
+    <color name="leaderboard_card">#BBDEFB</color>
+    <color name="leaderboard_text">#0D47A1</color>
+    <color name="mystery_accent">#3b82f6</color>
+    <color name="mystery_bar">#1e3a5f</color>
+    <color name="mystery_bg">#0f172a</color>
+    <color name="scifi_accent">#10b981</color>
+    <color name="scifi_bar">#064e3b</color>
+    <color name="scifi_bg">#022c22</color>
+    <color name="success">#10b981</color>
+    <color name="textLight">#e2e8f0</color>
+    <color name="textMuted">#94a3b8</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Escape Room Mystery</string>
+    <string name="channel_id">escape_room_channel</string>
+    <string name="channel_name">Level Unlock Alerts</string>
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorPrimary</item>
+
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:textColorSecondary">#000000</item>
+    </style>
+    <style name="BtnGold" parent="BtnPrimary">
+        <item name="android:background">@drawable/btn_gold</item>
+    </style>
+    <style name="BtnGray" parent="BtnPrimary">
+        <item name="android:background">@drawable/btn_gray</item>
+    </style>
+    <style name="BtnGreen" parent="BtnPrimary">
+        <item name="android:background">@drawable/btn_green</item>
+    </style>
+    <style name="BtnPrimary" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/btn_purple</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+    <style name="BtnRed" parent="BtnPrimary">
+        <item name="android:background">@drawable/btn_red</item>
+    </style>
+    <style name="ThemeOverlay.App.DatePicker" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <item name="android:textColorPrimary">#000000</item>
+        <item name="android:textColorSecondary">#000000</item>
+    </style>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Escape Room Mystery</string>
+    <string name="channel_id">escape_room_channel</string>
+    <string name="channel_name">Level Unlock Alerts</string>
+
+    <!-- Spinner entries -->
+    <string-array name="room_themes">
+        <item>Horror</item>
+        <item>Mystery</item>
+        <item>Sci-Fi</item>
+    </string-array>
+</resources>

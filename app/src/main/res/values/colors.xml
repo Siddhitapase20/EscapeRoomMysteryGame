@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Default (Mystery) -->
+    <color name="colorPrimary">#0f172a</color>
+    <color name="colorPrimaryDark">#1e3a5f</color>
+    <color name="colorAccent">#3b82f6</color>
+
+    <!-- Horror theme -->
+    <color name="horror_bg">#2d0a0a</color>
+    <color name="horror_bar">#7f1d1d</color>
+    <color name="horror_accent">#ef4444</color>
+
+    <!-- Mystery theme -->
+    <color name="mystery_bg">#0f172a</color>
+    <color name="mystery_bar">#1e3a5f</color>
+    <color name="mystery_accent">#3b82f6</color>
+
+    <!-- Sci-Fi theme -->
+    <color name="scifi_bg">#022c22</color>
+    <color name="scifi_bar">#064e3b</color>
+    <color name="scifi_accent">#10b981</color>
+
+    <!-- Common -->
+    <color name="white">#FFFFFF</color>
+    <color name="gold">#fbbf24</color>
+    <color name="success">#10b981</color>
+    <color name="danger">#ef4444</color>
+    <color name="textLight">#e2e8f0</color>
+    <color name="textMuted">#94a3b8</color>
+    <color name="cardBg">#00000033</color>
+
+    <color name="leaderboard_bg">#E3F2FD</color>      <!-- light blue background -->
+    <color name="leaderboard_card">#BBDEFB</color>    <!-- slightly darker card -->
+    <color name="leaderboard_text">#0D47A1</color>    <!-- dark blue text -->
+</resources>

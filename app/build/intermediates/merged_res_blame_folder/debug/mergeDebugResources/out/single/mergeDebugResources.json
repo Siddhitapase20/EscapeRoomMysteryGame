@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.escaperoom.game.app-debug-31:/layout_activity_records.xml.flat",
+        "source": "com.escaperoom.game.app-main-33:/layout/activity_records.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_btn_green.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\btn_green.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_btn_gold.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\btn_gold.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_btn_red.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\btn_red.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_edittext_bg.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\edittext_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_setup.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_records.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_records.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_game.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_game.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_btn_purple.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\btn_purple.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_card_bg.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\card_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_level2.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_level2.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\layout_activity_level3.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\layout\\activity_level3.xml"
+    },
+    {
+        "merged": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-debug-31:\\drawable_btn_gray.xml.flat",
+        "source": "C:\\Users\\Siddhi\\.gradle\\daemon\\9.0-milestone-1\\com.escaperoom.game.app-main-33:\\drawable\\btn_gray.xml"
+    }
+]
